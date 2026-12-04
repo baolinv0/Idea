@@ -27,3 +27,9 @@
 [研究 Idea 与最小验证路径](ae_delay_motion_blur/2026-12-02/README.md)
 
 受 RawMoment 启发，显式模拟历史 AE 决策与当前运动之间的曝光失配，比较后端补偿、前端预防与 ISP 能力感知联合优化。当前为 PROBE，尚无实验结果及新颖性确认。
+
+## Unified 3A：从 Action 联合到决策充分的场景表征
+
+[研究 Idea、场景耦合矩阵与后续验证路径](unified_3a_representation/2026-12-04/README.md)
+
+2026-12-04 讨论归档。区分跨任务梯度冲突与真实物理折中，梳理联合可能收益的具体场景，提出 Feature-level 联合与统一系统目标、独立策略输出，并保留 Oracle Feature 和预测式表征的递进验证路径。当前为 PROBE，场景收益均待验证，暂不启动新实验或确定网络方案。
